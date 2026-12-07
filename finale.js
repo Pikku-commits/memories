@@ -23,7 +23,7 @@ const letter = [
   "আজ তোমাকে একটা সাদা গোলাপ দিলাম।",
   "আর আমার সমস্ত আগামী সন্ধ্যা থেকে তোমার জন্য একটু করে সময় রেখে দিলাম।",
   "ইতি,",
-  "তোমার এক বড্ড বেহায়া প্রেমিক। 🤍"
+  "তোমার একান্ত সাঁঝবাতি"
 ];
 
 const lastAnswers = [
@@ -199,8 +199,8 @@ export function createFinale({getState,save,onEnding=()=>{},onReplay=()=>{},onQu
       for(const i of [1,2,4,12,13])p.append(copy(letter[i]));
       const rest=el('details','fin-full-letter');
       rest.append(el('summary','','পুরো চিঠিটা পড়ি'));
-      for(const line of letter.slice(1))rest.append(copy(line));
-      p.append(copy(letter[letter.length-1]),rest);
+      for(const line of letter.slice(1,-2))rest.append(copy(line));
+      p.append(rest,copy(letter.slice(-2).join("\n")));
       p.append(next('চিঠিটা যত্ন করে রাখলাম',()=>go('question')));
     }else if(state.step==='question'){
       const p=panel('fin-question');p.append(heading('আচ্ছা প্রিয়, আমার সঙ্গে একটা গোটা জীবন পথ চলবে?'));
