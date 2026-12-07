@@ -1,0 +1,4 @@
+Music: Bheja Duto Kaak — Kaaktaal
+Recording provided by the project owner as "Bheja Duto Kaak Kaaktaal Raw V02 Ch 08.mp3". The original stereo MP3 is included in full. Music rights remain with their respective holders. The project's source-code license does not cover this recording. Confirm permission for public web streaming and redistribution before publishing, or replace assets/music.mp3 with a recording licensed for those uses.
+
+Rain, wind, wheels, roof taps, distant thunder, kettle, bell, spoon and interface chimes are synthesized procedurally by audio.js with the Web Audio API. There are no third-party sound-effect samples.

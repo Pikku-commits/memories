@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="একটা রিকশা, একটা দীর্ঘ পথ, একটুখানি বৃষ্টি, আর তুমি।">
+  <title>পথ ফুরিয়ো না</title>
+  <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./finale.css">
+</head>
+<body data-mode="opening">
+  <canvas id="world" aria-label="বৃষ্টিভেজা শহরে রিকশার পথ"></canvas>
+  <div id="atmosphere" aria-hidden="true"></div>
+  <div id="scene-overlay"></div>
+  <header id="topbar">
+    <div id="brand"><span id="brandmark" aria-hidden="true"></span><span>পথ ফুরিয়ো না</span></div>
+    <nav id="tools" aria-label="যাত্রার সরঞ্জাম"></nav>
+  </header>
+  <section id="travel-status" hidden aria-label="যাত্রার অগ্রগতি"></section>
+  <main id="story-panel" tabindex="-1"></main>
+  <aside id="journey-foot" aria-label="পথের মানচিত্র"></aside>
+  <section id="drive-tools" hidden aria-label="রিকশা চালানো"></section>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="popup" aria-labelledby="popup-heading"><div id="modal-inner">
+    <header><h2 id="popup-heading"></h2><button id="dismiss" type="button" aria-label="বন্ধ করো"></button></header>
+    <div id="modal-content"></div>
+  </div></dialog>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
